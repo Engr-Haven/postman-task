@@ -1,0 +1,6 @@
+# Ignore my environment variables >>>
+.env
+
+# Ignore the following files >>>
+app.py
+post_me.py
