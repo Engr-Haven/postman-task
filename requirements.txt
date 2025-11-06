@@ -3,3 +3,8 @@ fastapi
 dotenv
 uvicorn
 pydantic
+pymysql
+SQLAlchemy
+bcrypt
+jwt
+alembic

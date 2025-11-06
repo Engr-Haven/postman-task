@@ -2,5 +2,8 @@
 .env
 
 # Ignore the following files >>>
-app.py
 post_me.py
+
+
+.vscode
+settings.json
